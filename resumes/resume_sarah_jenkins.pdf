@@ -1,0 +1,55 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 997 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+13 TL
+(Sarah Jenkins) Tj
+T* (Email: sarah.jenkins@email.com | Phone: \(555\) 443-2211 | Location: San Francisco, CA) Tj
+T* () Tj
+T* (SUMMARY:) Tj
+T* (Junior Backend Software Engineer with 2 years of experience developing REST APIs and web services using Python, Flask, and Django. Regular user of Git version control and PostgreSQL.) Tj
+T* () Tj
+T* (SKILLS:) Tj
+T* (- Backend: Python, REST APIs, Flask, Django, FastAPI) Tj
+T* (- Database: PostgreSQL, Redis) Tj
+T* (- Tools: Git, Docker, Postman, Linux) Tj
+T* () Tj
+T* (EXPERIENCE:) Tj
+T* (Junior Backend Developer | BayArea Web Apps | 2022 - 2024 \(2 years\)) Tj
+T* (- Built and documented microservice REST APIs in Python using Flask and FastAPI.) Tj
+T* (- Maintained source code repositories and CI/CD triggers with Git.) Tj
+T* (- Implemented secure API endpoints and database ORM queries.) Tj
+T* () Tj
+T* (EDUCATION:) Tj
+T* (- Bachelor of Science in Software Engineering | San Jose State University \(2018 - 2022\)) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1359
+%%EOF

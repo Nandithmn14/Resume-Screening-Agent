@@ -1,0 +1,458 @@
+[
+  {
+    "candidate_name": "Alex Morgan",
+    "filename": "resume_alex_morgan.txt",
+    "final_score": 75.64,
+    "sub_scores": {
+      "skills_score_50pct": 100.0,
+      "nlp_similarity_30pct": 18.8,
+      "experience_score_15pct": 100.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Data Visualization",
+      "Git",
+      "Pandas",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "missing_skills": [],
+    "extracted_skills": [
+      "Bash",
+      "Data Visualization",
+      "Docker",
+      "Flask",
+      "Git",
+      "Linux",
+      "Matplotlib",
+      "MySQL",
+      "NumPy",
+      "Pandas",
+      "PostgreSQL",
+      "Python",
+      "REST APIs",
+      "SQL",
+      "SQLite",
+      "Seaborn"
+    ],
+    "extracted_experience": "3.0 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Full skills match (6/6: Data Visualization, Git, Pandas, Python, REST APIs, SQL). Meets experience requirement with 3.0 yrs (req: 2.0 yrs). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). High contextual text similarity (18.8%).",
+    "rank": 1
+  },
+  {
+    "candidate_name": "Rachel Green",
+    "filename": "resume_rachel_green.docx",
+    "final_score": 75.04,
+    "sub_scores": {
+      "skills_score_50pct": 100.0,
+      "nlp_similarity_30pct": 16.8,
+      "experience_score_15pct": 100.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Data Visualization",
+      "Git",
+      "Pandas",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "missing_skills": [],
+    "extracted_skills": [
+      "Data Visualization",
+      "Docker",
+      "Flask",
+      "Git",
+      "Matplotlib",
+      "NumPy",
+      "Pandas",
+      "Python",
+      "REST APIs",
+      "SQL",
+      "Seaborn"
+    ],
+    "extracted_experience": "3.0 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Full skills match (6/6: Data Visualization, Git, Pandas, Python, REST APIs, SQL). Meets experience requirement with 3.0 yrs (req: 2.0 yrs). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). High contextual text similarity (16.8%).",
+    "rank": 2
+  },
+  {
+    "candidate_name": "Priya Sharma",
+    "filename": "resume_priya_sharma.docx",
+    "final_score": 74.5,
+    "sub_scores": {
+      "skills_score_50pct": 100.0,
+      "nlp_similarity_30pct": 14.99,
+      "experience_score_15pct": 100.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Data Visualization",
+      "Git",
+      "Pandas",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "missing_skills": [],
+    "extracted_skills": [
+      "Data Visualization",
+      "Excel",
+      "FastAPI",
+      "Git",
+      "NumPy",
+      "Pandas",
+      "Power BI",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "extracted_experience": "2.5 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Full skills match (6/6: Data Visualization, Git, Pandas, Python, REST APIs, SQL). Meets experience requirement with 2.5 yrs (req: 2.0 yrs). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). High contextual text similarity (15.0%).",
+    "rank": 3
+  },
+  {
+    "candidate_name": "Marcus Vance",
+    "filename": "resume_marcus_vance.pdf",
+    "final_score": 74.17,
+    "sub_scores": {
+      "skills_score_50pct": 100.0,
+      "nlp_similarity_30pct": 13.9,
+      "experience_score_15pct": 100.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Data Visualization",
+      "Git",
+      "Pandas",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "missing_skills": [],
+    "extracted_skills": [
+      "AWS",
+      "Data Visualization",
+      "Django",
+      "Docker",
+      "Git",
+      "Matplotlib",
+      "NumPy",
+      "Pandas",
+      "PostgreSQL",
+      "Python",
+      "R",
+      "REST APIs",
+      "SQL",
+      "Snowflake",
+      "Tableau"
+    ],
+    "extracted_experience": "4.0 years",
+    "extracted_education": "Master's Degree (M.S. / M.Tech / MBA / MCA)",
+    "explanation": "Full skills match (6/6: Data Visualization, Git, Pandas, Python, REST APIs, SQL). Meets experience requirement with 4.0 yrs (req: 2.0 yrs). Education: Master's Degree (M.S. / M.Tech / MBA / MCA). Moderate contextual text similarity (13.9%).",
+    "rank": 4
+  },
+  {
+    "candidate_name": "David Kim",
+    "filename": "resume_david_kim.docx",
+    "final_score": 55.79,
+    "sub_scores": {
+      "skills_score_50pct": 66.67,
+      "nlp_similarity_30pct": 8.18,
+      "experience_score_15pct": 100.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Data Visualization",
+      "Git",
+      "Python",
+      "SQL"
+    ],
+    "missing_skills": [
+      "Pandas",
+      "REST APIs"
+    ],
+    "extracted_skills": [
+      "Data Visualization",
+      "Excel",
+      "Git",
+      "Power BI",
+      "Python",
+      "R",
+      "SQL",
+      "Tableau"
+    ],
+    "extracted_experience": "2.0 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Matched 4/6 required skills (Data Visualization, Git, Python, SQL); Missing: Pandas, REST APIs. Meets experience requirement with 2.0 yrs (req: 2.0 yrs). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). Moderate contextual text similarity (8.2%).",
+    "rank": 5
+  },
+  {
+    "candidate_name": "Elena Rostova",
+    "filename": "resume_elena_rostova.txt",
+    "final_score": 52.27,
+    "sub_scores": {
+      "skills_score_50pct": 66.67,
+      "nlp_similarity_30pct": 8.97,
+      "experience_score_15pct": 75.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Git",
+      "Pandas",
+      "Python",
+      "SQL"
+    ],
+    "missing_skills": [
+      "Data Visualization",
+      "REST APIs"
+    ],
+    "extracted_skills": [
+      "Git",
+      "Linux",
+      "NumPy",
+      "Pandas",
+      "Python",
+      "SQL",
+      "Scipy"
+    ],
+    "extracted_experience": "1.5 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Matched 4/6 required skills (Git, Pandas, Python, SQL); Missing: Data Visualization, REST APIs. Has 1.5 yrs experience (below 2.0 yrs target). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). Moderate contextual text similarity (9.0%).",
+    "rank": 6
+  },
+  {
+    "candidate_name": "Sarah Jenkins",
+    "filename": "resume_sarah_jenkins.pdf",
+    "final_score": 47.39,
+    "sub_scores": {
+      "skills_score_50pct": 50.0,
+      "nlp_similarity_30pct": 7.96,
+      "experience_score_15pct": 100.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Git",
+      "Python",
+      "REST APIs"
+    ],
+    "missing_skills": [
+      "Data Visualization",
+      "Pandas",
+      "SQL"
+    ],
+    "extracted_skills": [
+      "Django",
+      "Docker",
+      "FastAPI",
+      "Flask",
+      "Git",
+      "Linux",
+      "PostgreSQL",
+      "Python",
+      "REST APIs",
+      "Redis"
+    ],
+    "extracted_experience": "2.0 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Matched 3/6 required skills (Git, Python, REST APIs); Missing: Data Visualization, Pandas, SQL. Meets experience requirement with 2.0 yrs (req: 2.0 yrs). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). Moderate contextual text similarity (8.0%).",
+    "rank": 7
+  },
+  {
+    "candidate_name": "Liam O'Connor",
+    "filename": "resume_liam_oconnor.pdf",
+    "final_score": 44.75,
+    "sub_scores": {
+      "skills_score_50pct": 66.67,
+      "nlp_similarity_30pct": 8.9,
+      "experience_score_15pct": 25.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Git",
+      "Pandas",
+      "Python",
+      "SQL"
+    ],
+    "missing_skills": [
+      "Data Visualization",
+      "REST APIs"
+    ],
+    "extracted_skills": [
+      "C++",
+      "Git",
+      "NumPy",
+      "Pandas",
+      "Python",
+      "SQL"
+    ],
+    "extracted_experience": "0.5 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Matched 4/6 required skills (Git, Pandas, Python, SQL); Missing: Data Visualization, REST APIs. Has 0.5 yrs experience (below 2.0 yrs target). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). Moderate contextual text similarity (8.9%).",
+    "rank": 8
+  },
+  {
+    "candidate_name": "TARUN G P",
+    "filename": "tarun.pdf",
+    "final_score": 40.9,
+    "sub_scores": {
+      "skills_score_50pct": 66.67,
+      "nlp_similarity_30pct": 8.57,
+      "experience_score_15pct": 0.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Git",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "missing_skills": [
+      "Data Visualization",
+      "Pandas"
+    ],
+    "extracted_skills": [
+      "CSS",
+      "Git",
+      "HTML",
+      "JavaScript",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "extracted_experience": "0.0 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Matched 4/6 required skills (Git, Python, REST APIs, SQL); Missing: Data Visualization, Pandas. No verifiable years of experience extracted. Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). Moderate contextual text similarity (8.6%).",
+    "rank": 9
+  },
+  {
+    "candidate_name": "Jordan Lee",
+    "filename": "resume_jordan_lee.txt",
+    "final_score": 39.48,
+    "sub_scores": {
+      "skills_score_50pct": 50.0,
+      "nlp_similarity_30pct": 6.62,
+      "experience_score_15pct": 50.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Pandas",
+      "Python",
+      "SQL"
+    ],
+    "missing_skills": [
+      "Data Visualization",
+      "Git",
+      "REST APIs"
+    ],
+    "extracted_skills": [
+      "Excel",
+      "Pandas",
+      "Python",
+      "SQL"
+    ],
+    "extracted_experience": "1.0 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Matched 3/6 required skills (Pandas, Python, SQL); Missing: Data Visualization, Git, REST APIs. Has 1.0 yrs experience (below 2.0 yrs target). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). Low contextual relevance to Job Description (6.6%).",
+    "rank": 10
+  },
+  {
+    "candidate_name": "Carlos Mendez",
+    "filename": "resume_carlos_mendez.docx",
+    "final_score": 29.37,
+    "sub_scores": {
+      "skills_score_50pct": 16.67,
+      "nlp_similarity_30pct": 3.46,
+      "experience_score_15pct": 100.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [
+      "Git"
+    ],
+    "missing_skills": [
+      "Data Visualization",
+      "Pandas",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "extracted_skills": [
+      "CSS",
+      "Figma",
+      "Git",
+      "HTML",
+      "JavaScript",
+      "React",
+      "Redux",
+      "TypeScript",
+      "UI/UX"
+    ],
+    "extracted_experience": "3.0 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "Matched 1/6 required skills (Git); Missing: Data Visualization, Pandas, Python, REST APIs, SQL. Meets experience requirement with 3.0 yrs (req: 2.0 yrs). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). Low contextual relevance to Job Description (3.5%).",
+    "rank": 11
+  },
+  {
+    "candidate_name": "Emily Watson",
+    "filename": "resume_emily_watson.txt",
+    "final_score": 20.59,
+    "sub_scores": {
+      "skills_score_50pct": 0.0,
+      "nlp_similarity_30pct": 1.97,
+      "experience_score_15pct": 100.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [],
+    "missing_skills": [
+      "Data Visualization",
+      "Git",
+      "Pandas",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "extracted_skills": [
+      "Figma",
+      "Illustrator",
+      "Photoshop",
+      "UI/UX"
+    ],
+    "extracted_experience": "4.0 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "No required skills matched. Missing all: Data Visualization, Git, Pandas, Python, REST APIs, SQL. Meets experience requirement with 4.0 yrs (req: 2.0 yrs). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). Low contextual relevance to Job Description (2.0%).",
+    "rank": 12
+  },
+  {
+    "candidate_name": "Michael Chang",
+    "filename": "resume_michael_chang.pdf",
+    "final_score": 20.37,
+    "sub_scores": {
+      "skills_score_50pct": 0.0,
+      "nlp_similarity_30pct": 1.23,
+      "experience_score_15pct": 100.0,
+      "education_score_5pct": 100.0
+    },
+    "matched_skills": [],
+    "missing_skills": [
+      "Data Visualization",
+      "Git",
+      "Pandas",
+      "Python",
+      "REST APIs",
+      "SQL"
+    ],
+    "extracted_skills": [
+      "Google Ads",
+      "Google Analytics",
+      "SEM",
+      "SEO"
+    ],
+    "extracted_experience": "5.0 years",
+    "extracted_education": "Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.)",
+    "explanation": "No required skills matched. Missing all: Data Visualization, Git, Pandas, Python, REST APIs, SQL. Meets experience requirement with 5.0 yrs (req: 2.0 yrs). Education: Bachelor's Degree (B.S. / B.Tech / B.E. / B.A.). Low contextual relevance to Job Description (1.2%).",
+    "rank": 13
+  }
+]

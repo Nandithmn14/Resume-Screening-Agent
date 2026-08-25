@@ -1,0 +1,23 @@
+Alex Morgan
+Email: alex.morgan@email.com | Phone: (555) 019-2834 | Location: Austin, TX
+LinkedIn: linkedin.com/in/alex-morgan-sample | GitHub: github.com/alexmorgan-dev
+
+SUMMARY:
+Results-driven Python Developer and Data Analyst with 3 years of experience developing automated ETL data pipelines, processing complex datasets with Pandas and SQL, building REST APIs, and producing interactive data visualizations.
+
+SKILLS:
+- Programming & Scripting: Python, SQL, Bash
+- Data Libraries & Tools: Pandas, NumPy, Data Visualization, Matplotlib, Seaborn
+- Engineering & Web: REST APIs, Flask, Git, Docker, Linux
+- Databases: PostgreSQL, MySQL, SQLite
+
+PROFESSIONAL EXPERIENCE:
+Junior Data Analyst & Python Developer | DataSphere Corp | 2021 - 2024 (3 years)
+- Developed and optimized automated data ingestion pipelines using Python, SQL, and Pandas, reducing processing time by 35%.
+- Designed and maintained internal REST APIs to deliver structured analytics data to front-end dashboard applications.
+- Created insightful charts and reports using Data Visualization libraries (Matplotlib, Seaborn) for executive leadership.
+- Managed collaborative codebase workflows using Git version control and participated in sprint reviews.
+
+EDUCATION & CERTIFICATIONS:
+- Bachelor of Science in Computer Science | University of Texas (2017 - 2021)
+- Python for Data Science Certificate (IBM)

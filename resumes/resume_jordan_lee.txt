@@ -1,0 +1,19 @@
+Jordan Lee
+Email: jordan.lee@email.com | Phone: (555) 912-8834 | Location: Atlanta, GA
+
+SUMMARY:
+Aspiring Data Analyst and recent bootcamp graduate with 1 year of project experience in Python, SQL, and Pandas. Passionate about transitioning from healthcare into data analytics.
+
+SKILLS:
+- Core: Python, SQL, Pandas
+- Data: Excel, Statistics, Data Cleaning
+- Other: Jupyter Notebooks
+
+EXPERIENCE:
+Data Analytics Intern | HealthData Labs | 2023 - 2024 (1 year)
+- Applied Python and Pandas to clean clinical survey datasets.
+- Executed exploratory SQL queries to identify patient cohort statistics.
+
+EDUCATION & TRAINING:
+- Professional Certificate in Data Analytics (6-month intensive bootcamp) (2023)
+- Bachelor of Science in Biology | Emory University (2017 - 2021)

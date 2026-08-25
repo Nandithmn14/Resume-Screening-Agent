@@ -1,0 +1,19 @@
+Elena Rostova
+Email: elena.rostova@email.com | Phone: (555) 234-5678 | Location: Denver, CO
+
+SUMMARY:
+Junior Developer with 1.5 years of experience in Python scripting, SQL database operations, and data transformation using Pandas. Strong mathematical background and disciplined use of Git.
+
+TECHNICAL SKILLS:
+- Languages: Python, SQL
+- Libraries: Pandas, NumPy, Scipy
+- Tools: Git, Jupyter Notebooks, VS Code, Linux
+
+EXPERIENCE:
+Junior Python Programmer | Rocky Mountain Tech | 2023 - 2024 (1.5 years)
+- Wrote Python scripts to clean and transform transaction datasets with Pandas.
+- Executed SQL queries and database updates for weekly client reports.
+- Used Git for source control and collaboration with senior developers.
+
+EDUCATION:
+- Bachelor of Science in Mathematics | University of Colorado (2019 - 2023)
